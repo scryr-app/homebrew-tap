@@ -1,26 +1,26 @@
 class Scryr < Formula
   desc "Architecture maps and manifest CLI"
   homepage "https://github.com/scryr-app/scryr-dev"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
   on_macos do
     on_arm do
-      url "https://github.com/scryr-app/scryr-dev/releases/download/v0.8.0/scryr-darwin-aarch64.tar.gz"
-      sha256 "7263b1173bfd4ffc62cafd88affe210e8fd8e7c50f9490c6d47bd32da1c6c55e"
+      url "https://github.com/scryr-app/scryr-dev/releases/download/v0.8.1/homebrew-scryr-darwin-aarch64.tar.gz"
+      sha256 "189d221e4918c8fbf069a907d8d5e6a4ce35aa7c6c34e36645d5620a1ace9ba5"
     end
     on_intel do
-      url "https://github.com/scryr-app/scryr-dev/releases/download/v0.8.0/scryr-darwin-x86_64.tar.gz"
-      sha256 "3e810f631c6956aa22f1152ee2a4c21c9f6971c409d98bb1e3ea7ea8b386302d"
+      url "https://github.com/scryr-app/scryr-dev/releases/download/v0.8.1/homebrew-scryr-darwin-x86_64.tar.gz"
+      sha256 "40e3057b5009d4e0fd7b26d1120243e475ae3a6537a394bd1aedb850ec86bc71"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/scryr-app/scryr-dev/releases/download/v0.8.0/scryr-linux-aarch64.tar.gz"
-      sha256 "978b55f5194d2a7e7788d1a6db888388ee92f861f6ffdc863a83b95b87fc8ce8"
+      url "https://github.com/scryr-app/scryr-dev/releases/download/v0.8.1/homebrew-scryr-linux-aarch64.tar.gz"
+      sha256 "3bdc7720ee7a0be110334024921e948dc441bfb0d8c22377e0512d91639e17bb"
     end
     on_intel do
-      url "https://github.com/scryr-app/scryr-dev/releases/download/v0.8.0/scryr-linux-x86_64.tar.gz"
-      sha256 "bf99b826e3bd8fb5c52c27f7c9304a8e823247acf20b28676e194bef3ca9be65"
+      url "https://github.com/scryr-app/scryr-dev/releases/download/v0.8.1/homebrew-scryr-linux-x86_64.tar.gz"
+      sha256 "e1999c0efcdb3c23a91bb34843ebc1e2225cd22bc64bc7a534351d4178cca5bf"
     end
   end
   def install
